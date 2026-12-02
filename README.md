@@ -1,6 +1,8 @@
 # Árvore do Trabalho de Davi Casteliano
 
 Minha árvore reúne três gerações. De um lado estão Olivina e Daniel, pais do meu pai, Antonio. Do outro estão Jorge e Lourdes, pais da minha mãe, Daniela. Na última linha estou eu, Davi, ainda estudando e conhecendo caminhos para o futuro.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6a06696a-803f-40d7-841d-8d9bdf8faf64" />
+
 
 ## Quem faz parte da árvore
 
